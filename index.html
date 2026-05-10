@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delhi Horizon Travels — New Delhi</title>
+  <meta name="description" content="A New Delhi travel company for India tours, weekend getaways, and international holidays. Custom itineraries, transparent pricing, and 24-hour support." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="./index.html" aria-label="Delhi Horizon Travels home">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div>
+            <b>Delhi Horizon Travels</b>
+            <span>New Delhi • India</span>
+          </div>
+        </a>
+
+        <button id="navToggle" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          ≡
+        </button>
+
+        <div id="navLinks" class="nav-links" aria-label="Primary">
+          <a data-nav href="./index.html">Home</a>
+          <a data-nav href="./packages.html">Packages</a>
+          <a data-nav href="./track.html">Track</a>
+          <a data-nav href="./contact.html">Custom itinerary</a>
+        </div>
+
+        <div class="nav-cta">
+          <a class="btn small" href="./contact.html">Get a quote</a>
+          <a class="btn primary small" href="./packages.html">Explore deals</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <header class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot" aria-hidden="true"></span>Trusted travel planning, based in New Delhi</div>
+          <h1>Trips that feel effortless.<br/><span class="grad">Itineraries that feel personal.</span></h1>
+          <p class="lead">
+            From Delhi weekend escapes to Rajasthan classics and international holidays, we design trips around your time, budget, and comfort — with one Delhi-based coordinator from start to finish.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="./packages.html">Browse packages</a>
+            <a class="btn" href="./contact.html">Plan a custom trip</a>
+            <span class="pill">24-hour support during travel</span>
+          </div>
+
+          <div class="mini" aria-label="Highlights">
+            <div class="tile"><b>48–72 hrs</b><span>itinerary turnaround</span></div>
+            <div class="tile"><b>Delhi pickup</b><span>optional cab + airport</span></div>
+            <div class="tile"><b>Transparent</b><span>no surprise add-ons</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Trip planner">
+          <h3>Quick trip planner</h3>
+          <form id="planForm" class="search">
+            <div class="field">
+              <label for="origin">Starting city</label>
+              <input id="origin" class="control" type="text" value="New Delhi" autocomplete="address-level2" />
+            </div>
+            <div class="field">
+              <label for="destination">Destination</label>
+              <input id="destination" class="control" type="text" placeholder="e.g. Manali, Goa, Dubai" />
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="month">Travel month</label>
+                <select id="month" class="control">
+                  <option value="May">May</option>
+                  <option value="June">June</option>
+                  <option value="July">July</option>
+                  <option value="August">August</option>
+                  <option value="September">September</option>
+                  <option value="October">October</option>
+                  <option value="November">November</option>
+                  <option value="December">December</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="budget">Budget</label>
+                <select id="budget" class="control">
+                  <option>Value</option>
+                  <option selected>Comfort</option>
+                  <option>Premium</option>
+                  <option>Flexible</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn primary" type="submit">Save plan</button>
+            <div id="planToast" class="toast" role="status" aria-live="polite"></div>
+            <div class="hint">Tip: share traveler count + dates on the Contact page for a detailed quote.</div>
+          </form>
+        </aside>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <h2>Popular from New Delhi</h2>
+        <p class="sub">Handpicked routes that start smoothly from Delhi. Perfect for families, couples, and corporate groups.</p>
+
+        <div class="grid3">
+          <div class="card">
+            <span class="tag">Weekend</span>
+            <h3>Agra + Fatehpur Sikri (2D/1N)</h3>
+            <p>Sunrise Taj Mahal, curated food stops, and comfortable transfers from Delhi.</p>
+            <div class="price">
+              <b>From ₹7,999</b>
+              <span>per person</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="tag">Classic</span>
+            <h3>Jaipur Pink City (3D/2N)</h3>
+            <p>Fort views, bazaars, and heritage stays — designed for great pacing.</p>
+            <div class="price">
+              <b>From ₹12,499</b>
+              <span>per person</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <span class="tag">Hills</span>
+            <h3>Manali + Solang (5D/4N)</h3>
+            <p>Mountain views, optional snow activities, and warm hotel picks.</p>
+            <div class="price">
+              <b>From ₹18,900</b>
+              <span>per person</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Why travelers choose us</h2>
+        <p class="sub">We keep planning simple and execution tight, so your trip stays enjoyable even when plans change.</p>
+
+        <div class="split">
+          <div class="panel">
+            <h3>What you get</h3>
+            <ul class="list">
+              <li><div class="check" aria-hidden="true"></div><div><b>One Delhi coordinator</b><span>Single point of contact before and during travel</span></div></li>
+              <li><div class="check" aria-hidden="true"></div><div><b>Hotel shortlists</b><span>2–3 options per city with clear inclusions</span></div></li>
+              <li><div class="check" aria-hidden="true"></div><div><b>Support on WhatsApp</b><span>Fast resolution for drivers, check-ins, and changes</span></div></li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Best for</h3>
+            <ul class="list">
+              <li><div class="check" aria-hidden="true"></div><div><b>Families</b><span>Comfort-first pacing, safe stays, easy meals</span></div></li>
+              <li><div class="check" aria-hidden="true"></div><div><b>Couples</b><span>Scenic spots + privacy-friendly hotel choices</span></div></li>
+              <li><div class="check" aria-hidden="true"></div><div><b>Corporate groups</b><span>GST invoice, punctual transfers, clear schedules</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="pill">Delhi Horizon Travels</div>
+          <p class="muted" style="margin:10px 0 0">
+            A travel company based in New Delhi offering India tours and international holidays.
+          </p>
+          <div class="fine">© <span id="year"></span> Delhi Horizon Travels. All rights reserved.</div>
+        </div>
+        <div>
+          <b>Quick links</b>
+          <div style="display:grid;gap:8px;margin-top:10px">
+            <a href="./packages.html">Packages</a>
+            <a href="./about.html">About</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <b>New Delhi office</b>
+          <div class="muted" style="margin-top:10px">
+            Connaught Place, New Delhi (NCR)<br/>
+            Mon–Sat: 10:00 AM – 7:00 PM<br/>
+            WhatsApp support during travel
+          </div>
+          <div style="margin-top:12px">
+            <a class="btn small" href="./admin/index.html">Admin portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+

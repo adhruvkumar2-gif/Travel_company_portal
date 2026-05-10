@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track Request — Delhi Horizon Travels</title>
+  <meta name="description" content="Track your travel request using your query number. See status and the assigned travel executive." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="./index.html" aria-label="Delhi Horizon Travels home">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div>
+            <b>Delhi Horizon Travels</b>
+            <span>New Delhi • India</span>
+          </div>
+        </a>
+
+        <button id="navToggle" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          ≡
+        </button>
+
+        <div id="navLinks" class="nav-links" aria-label="Primary">
+          <a data-nav href="./index.html">Home</a>
+          <a data-nav href="./packages.html">Packages</a>
+          <a data-nav href="./track.html">Track</a>
+          <a data-nav href="./contact.html">Custom itinerary</a>
+        </div>
+
+        <div class="nav-cta">
+          <a class="btn small" href="./contact.html">New request</a>
+          <a class="btn primary small" href="./packages.html">Explore deals</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2>Track your request</h2>
+        <p class="sub">Enter your <b>Query Number</b> to see the status and your assigned travel executive.</p>
+
+        <div class="split">
+          <div class="panel">
+            <h3>Query number</h3>
+            <form id="trackForm" class="form">
+              <div class="field">
+                <label for="qNo">Query Number</label>
+                <input id="qNo" class="control" type="text" placeholder="e.g. DHT-260508-4821" />
+              </div>
+              <div class="help-row">
+                <button class="btn primary" type="submit">Track</button>
+                <a class="btn" href="./contact.html">Create new request</a>
+              </div>
+              <div id="trackToast" class="toast" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h3>Status</h3>
+            <div id="trackResult" class="muted" style="margin-top:10px">
+              No query loaded yet.
+            </div>
+            <div class="note" style="margin-top:10px">
+              Tip: After submitting the custom itinerary form, you’ll get a query number to track here.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="pill">Delhi Horizon Travels</div>
+          <p class="muted" style="margin:10px 0 0">
+            Based in New Delhi • Request tracking enabled.
+          </p>
+          <div class="fine">© <span id="year"></span> Delhi Horizon Travels.</div>
+        </div>
+        <div>
+          <b>Quick links</b>
+          <div style="display:grid;gap:8px;margin-top:10px">
+            <a href="./packages.html">Packages</a>
+            <a href="./contact.html">Custom itinerary</a>
+          </div>
+        </div>
+        <div>
+          <b>Admin</b>
+          <div style="margin-top:10px">
+            <a class="btn small" href="./admin/index.html">Admin portal</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+

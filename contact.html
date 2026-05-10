@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Delhi Horizon Travels</title>
+  <meta name="description" content="Contact a New Delhi travel company for custom itineraries, packages, and corporate travel. Share your dates and traveler count for a quick quote." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="./index.html" aria-label="Delhi Horizon Travels home">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div>
+            <b>Delhi Horizon Travels</b>
+            <span>New Delhi • India</span>
+          </div>
+        </a>
+
+        <button id="navToggle" class="hamburger" aria-label="Open menu" aria-expanded="false">
+          ≡
+        </button>
+
+        <div id="navLinks" class="nav-links" aria-label="Primary">
+          <a data-nav href="./index.html">Home</a>
+          <a data-nav href="./packages.html">Packages</a>
+          <a data-nav href="./track.html">Track</a>
+          <a data-nav href="./contact.html">Custom itinerary</a>
+        </div>
+
+        <div class="nav-cta">
+          <a class="btn small" href="./packages.html">View packages</a>
+          <a class="btn primary small" href="#form">Send details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2>Custom itinerary request</h2>
+        <p class="sub">
+          Fill the details and we’ll create the best itinerary as per your pocket. You’ll receive a <b>Query Number</b> to track your request.
+        </p>
+
+        <div class="split">
+          <div class="panel" id="form">
+            <h3>Enter your details</h3>
+            <form id="contactForm" class="form">
+              <div class="row2">
+                <div class="field">
+                  <label for="cName">Full name</label>
+                  <input id="cName" class="control" type="text" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="cPhone">Phone / WhatsApp</label>
+                  <input id="cPhone" class="control" type="tel" placeholder="+91 XXXXX XXXXX" required />
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label for="cDestination">Destination</label>
+                  <input id="cDestination" class="control" type="text" placeholder="e.g. Jaipur, Kashmir, Thailand" required />
+                </div>
+                <div class="field">
+                  <label for="cFrom">Starting city</label>
+                  <input id="cFrom" class="control" type="text" value="New Delhi" />
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label for="cTravelType">Travel type</label>
+                  <select id="cTravelType" class="control">
+                    <option selected>Domestic</option>
+                    <option>International</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="cTripType">Trip type</label>
+                  <select id="cTripType" class="control">
+                    <option selected>Round trip</option>
+                    <option>One way</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label for="cDepart">Departure date</label>
+                  <input id="cDepart" class="control" type="date" />
+                </div>
+                <div class="field">
+                  <label for="cReturn">Return date</label>
+                  <input id="cReturn" class="control" type="date" />
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label for="cAdults">Adults</label>
+                  <select id="cAdults" class="control">
+                    <option>1</option>
+                    <option selected>2</option>
+                    <option>3</option>
+                    <option>4</option>
+                    <option>5+</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="cHasKids">Children?</label>
+                  <select id="cHasKids" class="control">
+                    <option selected>No</option>
+                    <option>Yes</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="row2" id="kidsRow" style="display:none">
+                <div class="field">
+                  <label for="cKidsCount">How many children</label>
+                  <select id="cKidsCount" class="control">
+                    <option selected>1</option>
+                    <option>2</option>
+                    <option>3</option>
+                    <option>4+</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="cKidsAges">Children ages (optional)</label>
+                  <input id="cKidsAges" class="control" type="text" placeholder="e.g. 5, 9" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cNotes">Notes</label>
+                <textarea id="cNotes" class="control" rows="4" placeholder="Hotel category, cab/train/flight preference, any must-see places"></textarea>
+              </div>
+
+              <button class="btn primary" type="submit">Send request</button>
+              <div id="contactToast" class="toast" role="status" aria-live="polite"></div>
+              <div id="afterSubmit" class="note" style="margin-top:10px"></div>
+              <div class="note">WhatsApp confirmation is a clickable link (real auto-messaging needs WhatsApp Business API).</div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h3>New Delhi office</h3>
+            <p class="muted">
+              Connaught Place, New Delhi (NCR)<br/>
+              Mon–Sat: 10:00 AM – 7:00 PM
+            </p>
+            <ul class="list" style="margin-top:12px">
+              <li><div class="check" aria-hidden="true"></div><div><b>WhatsApp support during travel</b><span>Quick help for transfers, check-ins, and changes</span></div></li>
+              <li><div class="check" aria-hidden="true"></div><div><b>Transparent quote</b><span>Inclusions and exclusions clearly listed</span></div></li>
+              <li><div class="check" aria-hidden="true"></div><div><b>Flexible options</b><span>Value / Comfort / Premium hotel categories</span></div></li>
+            </ul>
+
+            <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" href="./packages.html">See packages</a>
+              <a class="btn" href="./track.html">Track request</a>
+              <a class="btn primary" href="./index.html">Back to home</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="pill">Delhi Horizon Travels</div>
+          <p class="muted" style="margin:10px 0 0">
+            Based in New Delhi • Custom itineraries with support.
+          </p>
+          <div class="fine">© <span id="year"></span> Delhi Horizon Travels.</div>
+        </div>
+        <div>
+          <b>Quick links</b>
+          <div style="display:grid;gap:8px;margin-top:10px">
+            <a href="./index.html">Home</a>
+            <a href="./packages.html">Packages</a>
+            <a href="./about.html">About</a>
+          </div>
+        </div>
+        <div>
+          <b>Hours</b>
+          <div class="muted" style="margin-top:10px">
+            Mon–Sat: 10:00 AM – 7:00 PM<br/>
+            Sunday: Closed
+          </div>
+            <div style="margin-top:12px">
+              <a class="btn small" href="./admin/index.html">Admin portal</a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AI agent widget (demo) -->
+  <button class="chat-fab" id="chatFab" type="button" aria-label="Open AI travel assistant">AI</button>
+  <div class="chat-box" id="chatBox" role="dialog" aria-label="AI travel assistant">
+    <div class="chat-head">
+      <div>
+        <b>AI Travel Assistant</b><br/>
+        <span>Quick help for your itinerary</span>
+      </div>
+      <button class="chat-close" id="chatClose" type="button" aria-label="Close">×</button>
+    </div>
+    <div class="chat-log" id="chatLog">
+      <div class="bubble">Tell me your destination + budget + days (example: “Manali, ₹30k, 4 days”).</div>
+    </div>
+    <div class="chat-input">
+      <input id="chatText" type="text" placeholder="Ask something…" />
+      <button class="btn primary small" id="chatSend" type="button">Send</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
